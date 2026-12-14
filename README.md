@@ -7,14 +7,14 @@
 - **Unidad de Aprendizaje:** Teoría de la Computación
 - **Carrera:** Ingeniería en Sistemas Computacionales
 - **Profesor:** Gabriel Hurtado Aviles
-- **Fecha de entrega:** 12/12/26
+- **Fecha de entrega:** la indicada en Classroom
 
 ## Nombres de los integrantes del equipo
 
 - Iker Gael Cruz Vargas
 - Maria Fernanda Santos Fuentes
 - Perla Santos Martinez
-
+-
 
 ---
 
@@ -196,7 +196,7 @@ python scripts/maquinas_turing.py --archivos
 - Iker Gael Cruz Vargas
 - Maria Fernanda Santos Fuentes
 - Perla Santos Martinez
-
+-
 
 ---
 
